@@ -1,0 +1,181 @@
+/* 0->600 */
+/*
+breakpoint 
+ */
+/*xs @media all and (max-width:599px) {
+    
+ } */
+/* sm */
+@media all and (min-width: 576px) {
+}
+/* md */
+@media all and (min-width: 768px) {
+  .navbar {
+    display: block;
+    min-height: 100vh;
+    position: fixed;
+    right: 0;
+    top: 0;
+    width: 70px;
+  }
+  .navbar span,
+  .navbar h1 {
+    display: none;
+  }
+  .main-content {
+    margin-right: 80px;
+  }
+  .header-content {
+    grid-template-columns: repeat(4, 1fr);
+    /* grid-template-columns: 1fr 1fr 1fr 280px; */
+    grid-template-areas: "logo connected user user";
+  }
+  .header-content .logo {
+    grid-area: logo;
+  }
+  .user-info {
+    grid-area: user;
+    justify-content: flex-end;
+    gap: 20px;
+  }
+  .header-content .connected {
+    grid-area: connected;
+  }
+  .connected {
+    width: fit-content;
+  }
+  .user-details {
+    display: block;
+  }
+  .income-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .income-card p {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "header header"
+      "income income"
+      "activity income-spanding"
+      "transactions transactions"
+      "bills accounts"
+      "budget payment";
+    gap: 10px;
+  }
+  .header-content {
+    grid-area: header;
+  }
+  .income-cards {
+    grid-area: income;
+  }
+  .activity {
+    grid-area: activity;
+  }
+  .transactions-section {
+    grid-area: transactions;
+  }
+  .monthly-bills {
+    grid-area: bills;
+  }
+  .budget-overview {
+    grid-area: budget;
+  }
+  .income-spending {
+    grid-area: income-spanding;
+  }
+  .accounts {
+    grid-area: accounts;
+  }
+  .payment-methods {
+    grid-area: payment;
+  }
+}
+/* lg */
+@media all and (min-width: 992px) {
+  .header-content {
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: 220px 100px 1fr 1fr 280px;
+    grid-template-areas: "logo  connected  . . user";
+  }
+  .header-content .logo {
+    grid-area: logo;
+  }
+  .user-info {
+    grid-area: user;
+  }
+  .header-content .connected {
+    grid-area: connected;
+  }
+  .connected {
+    width: fit-content;
+  }
+}
+/* xl */
+@media all and (min-width: 1200px) {
+  .navbar {
+    display: block;
+    width: 220px;
+    background-color: white;
+  }
+  .navbar span,
+  .navbar h1 {
+    display: block;
+  }
+  .main-content {
+    margin-right: 210px;
+  }
+  .income-card p {
+    font-size: 36px;
+    line-height: 40px;
+  }
+  .container {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas:
+      "header header header"
+      "income income income"
+      "activity transactions transactions"
+      "bills transactions transactions"
+      "budget income-spanding payment"
+      "budget accounts payment";
+  }
+}
+/* xxl */
+@media all and (min-width: 1400px) {
+  .xxl-20 {
+    width: 20%;
+  }
+  .xxl-25 {
+    width: 25%;
+  }
+  .xxl-33 {
+    width: 33.333%;
+  }
+  .xxl-50 {
+    width: 50%;
+  }
+  .xxl-80 {
+    width: 80%;
+  }
+  .xxl-100 {
+    width: 100%;
+  }
+  .navbar-xxl {
+    display: flex;
+  }
+  .menu-xxl {
+    display: none;
+  }
+  .rights-xxl {
+    width: 50%;
+    text-align: start;
+  }
+  .policy-xxl {
+    justify-content: space-between;
+    width: 35%;
+  }
+}
